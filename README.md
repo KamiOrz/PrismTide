@@ -4,8 +4,6 @@ A pocket-sized cyber aquarium and nine other animated scenes for an ESP32-S3, a 
 
 <img src="docs/prismtide-demo-retouched.png" width="480" alt="Retouched photo of the PrismTide prototype in Aquarium mode">
 
-AI-retouched from [the original video still](docs/prismtide-demo.jpg).
-
 ## Controls
 
 | Control | Action |
