@@ -2,7 +2,9 @@
 
 A pocket-sized cyber aquarium and nine other animated scenes for an ESP32-S3, a 240 × 240 display, and a reflective prism. PrismTide runs offline and draws each frame directly on the device.
 
-<img src="docs/prismtide-demo.jpg" width="480" alt="Aquarium mode on the PrismTide prototype, captured from a real device recording">
+<img src="docs/prismtide-demo-retouched.png" width="480" alt="Retouched photo of the PrismTide prototype in Aquarium mode">
+
+AI-retouched from [the original video still](docs/prismtide-demo.jpg).
 
 ## Controls
 
