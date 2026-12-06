@@ -20,6 +20,10 @@ At 115200 baud, the USB serial commands `N`, `M`, and `O` also select the next s
 
 ## Scenes
 
+![Nine PrismTide scenes: Saturn Rings, Deep-Sea Jellyfish, Hyperspace Portal, Neon Fireworks, Rainy Night Railway, Moonrise Valley, Rocket Launch, Digital Butterfly, and Floating Lotus](docs/prismtide-scenes.png)
+
+One still per scene, rendered from the firmware's animation code.
+
 1. **Cyber Aquarium** — Neon fish, bubbles, and swaying aquatic plants.
 2. **Saturn Rings** — A golden ring system and an orbiting moon.
 3. **Deep-Sea Jellyfish** — Pulsing bodies and glowing tentacles.
